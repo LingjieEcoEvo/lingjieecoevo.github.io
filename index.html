@@ -32,7 +32,7 @@
 	</style>
 </head>
 
-<body class="is-preload">
+<body class="is-preload home-refined">
 
 	<!-- Header -->
 	<header id="header">
@@ -89,7 +89,7 @@
 			<div class="profile-info" style="
 						position: relative;
 						overflow: hidden;
-						flex-basis: 70%; 
+						flex-basis: 70%;
 						padding: 30px;
 						font-size: 14pt;
 						background-color: #f8f9fa; /* 浅灰色背景 */
@@ -97,13 +97,13 @@
 						border-radius: 15px; /* 圆角 */
 						box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* 轻微阴影 */
 					">
-				<div id="particles-js" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none;"></div>
+				<div id="particles-js" aria-hidden="true" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none;"></div>
 				<div style="position: relative; z-index: 1;">
 				<span style="font-weight: 1000;font-size: 36pt;color: #052659;">Bio & Vision</span>
 				<p style="font-style: italic; color: #555;">Marine Microbiology and Computational Virology</p>
-				<p>Hi! I am a Program-Specific Assistant Professor at <a href="https://cls.kuicr.kyoto-u.ac.jp/en/">Kyoto University</a>. I study marine viruses and microbial ecology. I see viruses as important parts of the biosphere, not only as pathogens.</p>
-				<p>I use metagenomics and comparative genomics to understand how viruses evolve, interact with their hosts, and respond to environmental change.</p>
-				<p>I am particularly interested in genes of unknown function in the ocean. I combine sequence analysis, protein structures, and machine learning to predict their functions and identify candidates for experimental studies.</p>
+				<p>Hi! I am a Program-Specific Assistant Professor at <a href="https://cls.kuicr.kyoto-u.ac.jp/en/">Kyoto University</a>. I study marine viruses and microbial ecology. I see viruses not only as pathogens but also as important parts of the biosphere.</p>
+				<p>Using metagenomics and comparative genomics, I explore how viruses evolve, interact with their hosts, and respond to environmental change.</p>
+				<p>Another key interest of mine is genes of unknown function in the ocean. I combine sequence analysis, protein structure analysis, and machine learning to predict their functions and identify candidates for experimental studies.</p>
 				</div>
 			</div>
 		</section>
@@ -111,65 +111,93 @@
 		<!-- News Section -->
 		<section id="news">
 			<header class="major">
-				<h2>Highlight News</h2>
+				<h2>News</h2><span class="news-scroll-note">Scroll for earlier news</span>
 			</header>
 
-			<div id="newsList">
+			<div id="newsList" class="news-scroll" tabindex="0" role="region" aria-label="Recent news, scroll for earlier items">
 				<ul class="news-flex-list">
-					<li><img src="images/news/20261218_AORI.jpg" alt="Special lecture at AORI, The University of Tokyo"><div class="news-text"><p>2026/12/18, Gave a special lecture at AORI, The University of Tokyo.</p></div></li>
-					<li><div class="news-text"><p>2026/12/11, Gave an online talk at VoMaC.</p></div></li>
-					<li><div class="news-text"><p>2026/08/19, <a href="https://doi.org/10.1093/bib/bbag445">DeepKOALA</a> was published in <em>Briefings in Bioinformatics</em>.</p></div></li>
-					<li><div class="news-text"><p>2026/08/07, Our <a href="https://doi.org/10.64898/2026.08.04.742344">VirGenes paper</a> is available as a preprint on bioRxiv.</p></div></li>
-					<li><div class="news-text"><p>2026/07/11, Our <a href="https://doi.org/10.1264/jsme2.ME26018">HaV study</a> was published in <em>Microbes and Environments</em>.</p></div></li>
-					<li><div class="news-text"><p>2025/12/17, Our <a href="https://doi.org/10.1128/msystems.00932-25">deep-ocean giant virus study</a> was published in <em>mSystems</em>.</p></div></li>
-					<li>
+<li><img src="images/news/20261218_AORI.jpg" alt="Special lecture at AORI, The University of Tokyo"><div class="news-text"><p><time>2026/12/18</time><span class="news-copy">Gave a special lecture at AORI, The University of Tokyo.</span></p></div></li>
+<li><div class="news-text"><p><time>2026/12/11</time><span class="news-copy">Gave an online talk at VoMaC.</span></p></div></li>
+<li><img  src="images/news/jsme39-2026.jpg" alt="Environmental Virus Research Group session at JSME39, photo from Ogata Lab" loading="lazy"><div class="news-text"><p><time>2026/09/29</time><span class="news-copy">Gave a talk on giant virus glycan diversity at <a href="https://cls.kuicr.kyoto-u.ac.jp/%E6%97%A5%E6%9C%AC%E5%BE%AE%E7%94%9F%E7%89%A9%E7%94%9F%E6%85%8B%E5%AD%A6%E4%BC%9A%E7%AC%AC39%E5%9B%9E%E9%AB%98%E7%9F%A5%E5%A4%A7%E4%BC%9A%E3%81%AB%E5%8F%82%E5%8A%A0%E3%80%81%E6%B2%A2%E5%B1%B1%E3%81%AE/">JSME39 / ASME16</a> in Kochi, Japan.</span></p></div></li>
+<li><img src="images/news/202609_EMBL_Tara_group.webp" alt="Tara Oceans 10-year conference group photograph, EMBL Heidelberg"><div class="news-text"><p><time>2026/09/01-04</time><span class="news-copy">Gave a talk on glycosylation systems in giant viruses at the <a href="https://www.embl.org/about/info/course-and-conference-office/events/pgo26-01/">Tara Oceans 10-year conference</a> at EMBL Heidelberg. <a href="https://bsky.app/profile/events.embl.org/post/3muw23fggzz2q">Photo: EMBL Events</a>.</span></p></div></li>
+<li><img class="news-paper" src="images/works/deepkoala-cover.png" alt="Paper title and authors"><div class="news-text"><p><time>2026/08/19</time><span class="news-copy"><a href="https://doi.org/10.1093/bib/bbag445">DeepKOALA</a> was published in <em>Briefings in Bioinformatics</em>.</span></p></div></li>
+<li><img class="news-paper" src="images/works/virgenes-cover.png" alt="Paper title and authors"><div class="news-text"><p><time>2026/08/07</time><span class="news-copy">Our <a href="https://doi.org/10.64898/2026.08.04.742344">VirGenes paper</a> is available as a preprint on bioRxiv.</span></p></div></li>
+<li><img class="news-paper" src="images/works/hav-cover.png" alt="Paper title and authors"><div class="news-text"><p><time>2026/07/11</time><span class="news-copy">Our <a href="https://doi.org/10.1264/jsme2.ME26018">HaV study</a> was published in <em>Microbes and Environments</em>.</span></p></div></li>
+<li><div class="news-text"><p><time>2026/01/07</time><span class="news-copy">Gave an invited online talk on glycan-related genes in giant viruses at the Tara Oceans TOSS-ECR seminar.</span></p></div></li>
+<li><img class="news-paper" src="images/works/deep-ocean-cover.png" alt="Paper title and authors"><div class="news-text"><p><time>2025/12/17</time><span class="news-copy">Our <a href="https://doi.org/10.1128/msystems.00932-25">deep-ocean giant virus study</a> was published in <em>mSystems</em>.</span></p></div></li>
+<li><img src="images/news/ringberg2025.jpg" alt="Ringberg Symposium group photograph" loading="lazy"><div class="news-text"><p><time>2025/12/15-19</time><span class="news-copy">Gave a talk at the <a href="https://cls.kuicr.kyoto-u.ac.jp/giant-virus-biology-symposium%E3%81%AB%E3%81%A6%E3%80%81%E5%8F%A3%E9%A0%AD%E7%99%BA%E8%A1%A8%E3%81%8C%E8%A1%8C%E3%82%8F%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82/">6th Ringberg Symposium on Giant Virus Biology</a> in Germany.</span></p></div></li>
+<li>
 						<img src="images/news/magic2025.jpg" alt="News Image">
 						<div class="news-text">
-							<p>2025/12/11, Invited to give a talk "Unveiling Microbial Dark Matter Ecologies" at the
+							<p><time>2025/12/11</time><span class="news-copy">Invited to give a talk "Unveiling Microbial Dark Matter Ecologies" at the
 								<a href="https://www.magic-inno.com/microbiomewebinar2025">2025 MagIC Microbiome
 									Webinar</a>.
-							</p>
+							</span></p>
 						</div>
 					</li>
-					<li>
+<li><div class="news-text"><p><time>2025/11/06-07</time><span class="news-copy">Attended OceanDNA Tech at AORI, The University of Tokyo.</span></p></div></li>
+<li><img  src="images/news/jsme38-2025.jpg" alt="Viral glycan gene talk at JSME38, photo from Ogata Lab" loading="lazy"><div class="news-text"><p><time>2025/09/09</time><span class="news-copy">Gave a talk on viral glycan genes at <a href="https://cls.kuicr.kyoto-u.ac.jp/%E6%97%A5%E6%9C%AC%E5%BE%AE%E7%94%9F%E7%89%A9%E7%94%9F%E6%85%8B%E5%AD%A6%E4%BC%9A%E7%AC%AC38%E5%9B%9E%E6%9D%B1%E4%BA%AC%E5%A4%A7%E4%BC%9A%E3%81%AB%E5%8F%82%E5%8A%A0%E3%80%81%E7%99%BA%E8%A1%A8%E3%82%92/">JSME38</a> in Tokyo, and helped organize the Environmental Virus Research Group luncheon seminar.</span></p></div></li>
+<li>
 						<img src="images/news/20250501Nice.JPG" alt="News Image">
 						<div class="news-text">
-							<p>2025/05/16, Nice again! Love the ECR of Tara Oceans so much.</p>
+							<p><time>2025/05/16</time><span class="news-copy">Nice again! Love the ECR of Tara Oceans so much.</span></p>
 						</div>
 					</li>
-					<li>
+<li><div class="news-text"><p><time>2025/05/12-05/15</time><span class="news-copy">Gave a talk at the <a href="https://fondationtaraocean.org/en/home/">2025 Tara Oceans retreat</a> in Nice, France.</span></p></div></li>
+<li><img src="images/news/avw12.png" alt="Official AVW12 conference artwork" loading="lazy"><div class="news-text"><p><time>2025/05/05-05/09</time><span class="news-copy">Gave a talk at the <a href="https://avw12.sciencesconf.org/?lang=en">12th Aquatic Virus Workshop</a> in Banyuls-sur-Mer, France.</span></p></div></li>
+<li><img class="news-paper" src="images/works/condensing-cover.png" alt="Communications Biology paper title and authors" loading="lazy"><div class="news-text"><p><time>2025/03/28</time><span class="news-copy">Our <a href="https://doi.org/10.1038/s42003-025-07905-3">study on viral nucleoproteins</a> was published in <em>Communications Biology</em>.</span></p></div></li>
+<li><img class="news-paper" src="images/works/coastal-cover.png" alt="mSystems paper title and authors" loading="lazy"><div class="news-text"><p><time>2024/12/23</time><span class="news-copy">Our <a href="https://doi.org/10.1128/msystems.01168-24">giant virus microdiversity paper</a> was published in <em>mSystems</em>.</span></p></div></li>
+<li><img src="images/news/jsme37.jpg" alt="Official JSME37 conference banner" loading="lazy"><div class="news-text"><p><time>2024/10/28-31</time><span class="news-copy">Presented a poster at <a href="https://2024.jsme-conference.net/">JSME37</a> in Hiroshima.</span></p></div></li>
+<li><div class="news-text"><p><time>2024/10/18</time><span class="news-copy">Joined the annual <a href="https://www.bic.kyoto-u.ac.jp/index_J.html">BIC</a> picnic.</span></p></div></li>
+<li><img class="news-paper" src="images/news/togo2024-poster.png" alt="Public poster for the Togo Day Symposium" loading="lazy"><div class="news-text"><p><time>2024/10/05</time><span class="news-copy">Presented our viral ortholog database at the <a href="https://biosciencedbc.jp/event/symposium/togo2024/poster/index.html">Togo Day Symposium</a> in Tokyo.</span></p></div></li>
+<li><div class="news-text"><p><time>2024/10/04</time><span class="news-copy">Presented a poster at a <a href="https://biosciencedbc.jp">DICP research meeting</a> in Tokyo.</span></p></div></li>
+<li><img class="news-paper" src="images/works/lake-cover.png" alt="The ISME Journal paper title and authors" loading="lazy"><div class="news-text"><p><time>2024/09/23</time><span class="news-copy">Our <a href="https://doi.org/10.1093/ismejo/wrae182">study on giant viruses in Lake Biwa</a> was published in <em>The ISME Journal</em>.</span></p></div></li>
+<li><div class="news-text"><p><time>2024/09/09-10</time><span class="news-copy">Co-organized the first aquatic microbial ecology meeting in Obama, Japan, and collected samples at Lake Suigetsu.</span></p></div></li>
+<li><img class="news-paper" src="images/works/transfer-cover.png" alt="Molecular Biology and Evolution paper title and authors" loading="lazy"><div class="news-text"><p><time>2024/08/02</time><span class="news-copy">Our <a href="https://doi.org/10.1093/molbev/msae161">study on gene transfer among giant viruses</a> was published in <em>Molecular Biology and Evolution</em>.</span></p></div></li>
+<li><div class="news-text"><p><time>2024/07/30</time><span class="news-copy">Hosted a lab tour for Sagano High School students and introduced giant viruses. <a href="https://www.kuicr.kyoto-u.ac.jp/sites/news/240731-2/">ICR news</a>.</span></p></div></li>
+<li><div class="news-text"><p><time>2024/05/27-05/30</time><span class="news-copy">Presented a poster at the <a href="https://fondationtaraocean.org/en/home/">2024 Tara Oceans retreat</a> in Nice, France.</span></p></div></li>
+<li><div class="news-text"><p><time>2024/05/27</time><span class="news-copy">Our <a href="https://doi.org/10.1016/j.cub.2024.04.085">study on the host range of mirusviruses</a> was published in <em>Current Biology</em>.</span></p></div></li>
+<li>
 						<img src="images/news/namecard.jpg" alt="News Image">
 						<div class="news-text">
-							<p>2024/04/01, The title is changed to
+							<p><time>2024/04/01</time><span class="news-copy">The title is changed to
 								<a href="https://www.t.kyoto-u.ac.jp/ja/about/name/8dyy8q">Program-Specific
 									Assistant Professor/特定助教</a>
-							</p>
+							</span></p>
 						</div>
 					</li>
-					<li>
+<li><div class="news-text"><p><time>2024/03/25</time><span class="news-copy">Received my Ph.D. in Science from <a href="https://sci.kyoto-u.ac.jp/ja">Kyoto University</a>.</span></p></div></li>
+<li><img src="images/news/defense2024.jpg" alt="PhD defense photograph from Ogata Lab" loading="lazy"><div class="news-text"><p><time>2024/01/17</time><span class="news-copy">Completed my Ph.D. defense at Kyoto University.</span></p></div></li>
+<li><img src="images/news/award2023.jpg" alt="ICR Award for Young Scientists photograph from Ogata Lab" loading="lazy"><div class="news-text"><p><time>2023/12/01</time><span class="news-copy">Received the <a href="https://www.kuicr.kyoto-u.ac.jp/sites/news/news_231208-2/">2023 ICR Award for Young Scientists</a> and gave an award lecture at Kyoto University.</span></p></div></li>
+<li>
 						<img src="images/news/JSME36.jpg" alt="News Image">
 						<div class="news-text">
-							<p>2023/11/27-11/30, Attended the
+							<p><time>2023/11/27-11/30</time><span class="news-copy">Attended the
 								<a href="https://2023.jsme-conference.net">JSME36</a> and did an invited talk
-							</p>
+							</span></p>
 						</div>
 					</li>
-					<li>
-						<img src="images/news/202310_polar.png" alt="News Image">
+<li><div class="news-text"><p><time>2023/11/24</time><span class="news-copy">Gave a talk at the International Young Scholars Forum, <a href="https://www.sjtu.edu.cn">Shanghai Jiao Tong University</a>.</span></p></div></li>
+<li><div class="news-text"><p><time>2023/10/05</time><span class="news-copy">Presented a poster on the viral ortholog database (VOC) at a <a href="https://cls.kuicr.kyoto-u.ac.jp/oral_poster/">DICP research meeting</a> in Tokyo.</span></p></div></li>
+<li><img class="news-paper" src="images/works/polar-cover.png" alt="Paper title and authors">
+
 						<div class="news-text">
-							<p>2023/09/24, The
+							<p><time>2023/09/24</time><span class="news-copy">The
 								<a href="https://www.nature.com/articles/s41467-023-41910-6">Polar Adaptation</a> paper
 								was accepted by *Nature Communications*.<br>
 								<a href="https://www.nature.com/collections/jadchbbhdi">Editors' Highlight</a>,
 								<a href="https://www.kyoto-u.ac.jp/ja/research-news/2023-10-13">Kyoto University
 									News</a>
-							</p>
+							</span></p>
 						</div>
 					</li>
-					<li>
-						<img src="images/news/mirusnews.jpg" alt="News Image">
+<li><div class="news-text"><p><time>2023/07/28</time><span class="news-copy">Hosted a high school lab tour and demonstrated microscopy. <a href="https://www.kuicr.kyoto-u.ac.jp/sites/news/230809-2/">ICR news</a>.</span></p></div></li>
+<li><div class="news-text"><p><time>2023/06/14</time><span class="news-copy">Gave a talk on network-based host prediction at a joint meeting with the <a href="https://mathbio.infront.kyoto-u.ac.jp">Mochizuki Lab</a>.</span></p></div></li>
+<li><div class="news-text"><p><time>2023/05/23-05/27</time><span class="news-copy">Presented a poster at the <a href="https://avw11.org/en">11th Aquatic Virus Workshop</a> in Québec City, Canada.</span></p></div></li>
+<li><img class="news-paper" src="images/works/mirus-cover.png" alt="Paper title and authors">
+
 						<div class="news-text">
-							<p>2023/03/16, The
+							<p><time>2023/03/16</time><span class="news-copy">The
 								<a href="https://www.nature.com/articles/s41586-023-05962-4">Mirus</a> paper was
 								accepted by *Nature*!!!<br>
 								<a
@@ -178,19 +206,32 @@
 									News</a><br>
 								<a href="https://blog.csdn.net/woodcorpse/article/details/130377238">Chinese
 									Translation/Blog</a>
-							</p>
+							</span></p>
 						</div>
 					</li>
-					<li>
-						<img src="images/news/msphere.webp" alt="News Image">
+<li><div class="news-text"><p><time>2023/03/14</time><span class="news-copy">Selected for the <a href="https://jss.or.jp/ikusei/sasakawa/old/2023.html">Sasakawa Scientific Research Grant</a> to study marine mirusviruses (PI).</span></p></div></li>
+<li><div class="news-text"><p><time>2022/10/31-11/03</time><span class="news-copy">Gave a talk at JSME35 in Sapporo, Japan.</span></p></div></li>
+<li><img  src="images/news/chaffron2022.jpg" alt="Chaffron Awards 2022, photo from Ogata Lab" loading="lazy"><div class="news-text"><p><time>2022/10/24</time><span class="news-copy">Received a <a href="https://cls.kuicr.kyoto-u.ac.jp/%E7%A0%94%E7%A9%B6%E5%AE%A4%E5%AD%A6%E7%94%9F%EF%BC%98%E5%90%8D%E3%81%8Csamuel%E3%81%95%E3%82%93%E3%81%A8marinna%E3%81%95%E3%82%93%E3%81%AB%E3%83%95%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5%E3%83%88/">Chaffron Award</a> for a research talk at the Ogata Lab.</span></p></div></li>
+<li><div class="news-text"><p><time>2022/06/07-06/10</time><span class="news-copy">Gave a talk at the <a href="https://fondationtaraocean.org/en/home/">2022 Tara Oceans retreat</a> in Nice, France.</span></p></div></li>
+<li><div class="news-text"><p><time>2022/05/01</time><span class="news-copy">Started working as a Program-Specific Researcher at <a href="https://cls.kuicr.kyoto-u.ac.jp">Kyoto University</a>.</span></p></div></li>
+<li><div class="news-text"><p><time>2021/06/27-07/01</time><span class="news-copy">Presented our virus-host prediction work at the online 10th Aquatic Virus Workshop.</span></p></div></li>
+<li><img class="news-paper" src="images/works/host-cover.png" alt="Paper title and authors">
+
 						<div class="news-text">
-							<p>2021/03/24, The
+							<p><time>2021/03/24</time><span class="news-copy">The
 								<a href="https://journals.asm.org/doi/epub/10.1128/msphere.01298-20">Host prediction</a>
 								paper was accepted by mSphere.
-							</p>
+							</span></p>
 						</div>
 					</li>
-				</ul>
+<li><img src="images/news/bicaward2021.jpg" alt="BIC Presentation Day award photograph" loading="lazy"><div class="news-text"><p><time>2021/03/04</time><span class="news-copy">Received the Gold Award at BIC Presentation Day.</span></p></div></li>
+<li><img src="images/news/award2019.jpg" alt="Environmental Virus Meeting news photograph" loading="lazy"><div class="news-text"><p><time>2019/11/02</time><span class="news-copy">Received the Best Presentation Award at the JSME Environmental Virus Meeting in Kyoto.</span></p></div></li>
+<li><div class="news-text"><p><time>2019/05/31-06/09</time><span class="news-copy">Collected samples at Uranouchi Inlet, Kochi, Japan.</span></p></div></li>
+<li><div class="news-text"><p><time>2019/04/05-04/08</time><span class="news-copy">Joined a lab tour of research and marine biology facilities in Kyoto and Shirahama.</span></p></div></li>
+<li><div class="news-text"><p><time>2019/04/01</time><span class="news-copy">Started my doctoral studies at <a href="https://sci.kyoto-u.ac.jp/ja">Kyoto University</a>.</span></p></div></li>
+<li><div class="news-text"><p><time>2018/11/11-13</time><span class="news-copy">Attended the 5th Neo-Virology Research Meeting at Awaji Yumebutai, Japan.</span></p></div></li>
+<li><div class="news-text"><p><time>2018/09/26</time><span class="news-copy">Arrived in Japan and joined the <a href="https://cls.kuicr.kyoto-u.ac.jp">Ogata Lab</a> at Kyoto University.</span></p></div></li>
+</ul>
 			</div>
 
 			<ul class="actions" style="text-align: center;">
@@ -345,33 +386,6 @@
 	</footer>
 
 	<!-- Scripts -->
-	<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
-	<script>
-		particlesJS("particles-js", {
-			"particles": {
-				"number": { "value": 40, "density": { "enable": true, "value_area": 800 } },
-				"color": { "value": "#052659" },
-				"shape": { "type": "circle" },
-				"opacity": { "value": 0.5, "random": false },
-				"size": { "value": 3, "random": true },
-				"line_linked": { "enable": true, "distance": 130, "color": "#4A90E2", "opacity": 0.4, "width": 1 },
-				"move": { "enable": true, "speed": 1.5, "direction": "none", "random": true, "straight": false, "out_mode": "out", "bounce": false }
-			},
-			"interactivity": {
-				"detect_on": "window",
-				"events": {
-					"onhover": { "enable": true, "mode": "grab" },
-					"onclick": { "enable": true, "mode": "push" },
-					"resize": true
-				},
-				"modes": {
-					"grab": { "distance": 140, "line_linked": { "opacity": 1 } },
-					"push": { "particles_nb": 4 }
-				}
-			},
-			"retina_detect": true
-		});
-	</script>
 	<script src="assets/js/jquery.min.js"></script>
 	<script src="assets/js/jquery.poptrox.min.js"></script>
 	<script src="assets/js/browser.min.js"></script>
@@ -379,6 +393,19 @@
 	<script src="assets/js/util.js"></script>
 	<script src="assets/js/main.js"></script>
 
+<script>
+(function(){
+  const panel=document.querySelector('.news-scroll');
+  const rows=Array.from(panel.querySelectorAll('.news-flex-list>li')).slice(0,5);
+  function fitNews(){if(!rows.length)return;const list=panel.querySelector('ul');
+    const h=rows[rows.length-1].offsetTop+rows[rows.length-1].offsetHeight-list.offsetTop;
+    if(h>0)panel.style.height=(h+2)+'px';
+  }
+  window.addEventListener('load',fitNews);window.addEventListener('resize',fitNews);
+  if(window.ResizeObserver){const obs=new ResizeObserver(fitNews);rows.forEach(r=>obs.observe(r));}
+  fitNews();
+})();
+</script>
 </body>
 
 </html>
